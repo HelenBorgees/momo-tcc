@@ -1,0 +1,46 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Android e Arduino
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.elf
+*.hex
+*.bin
+
+# Configuracoes locais e assinatura
+.env
+.env.*
+!.env.example
+google-services*.json
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+*service-account*.json
+
+# Temporarios do sistema
+.DS_Store
+Thumbs.db
+
+# Configuração local e saídas do firmware
+/firmware/momo_embarcado/momo_config.h
+/firmware/momo_embarcado/teste_replay
+/firmware/momo_embarcado/teste_replay.exe
+*.bak
+*.log
+/teste_replay.exe
